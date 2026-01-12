@@ -1,0 +1,6 @@
+@Goia_Alexandru_Lab11_HostAddress = http://localhost:5268
+
+GET {{Goia_Alexandru_Lab11_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

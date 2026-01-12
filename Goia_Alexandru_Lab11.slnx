@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Goia_Alexandru_Lab11/WebAPI.csproj" />
+  <Project Path="Goia_Alexandru_Lab11_Maui/Goia_Alexandru_Lab11.csproj" />
+</Solution>
